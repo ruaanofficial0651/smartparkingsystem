@@ -1,0 +1,46 @@
+.slot-action:disabled{visibility:hidden;cursor:default}
+.admin-slot-dot.reserved{background:#c2a261}
+.admin-slot-dot.occupied{background:#b8797b}
+.admin-slot-dot.maintenance{background:#959fa8}
+.admin-slot-dot.blocked{background:#475569}
+.legend-dot.blocked{background:#475569}
+.slot-tile.is-blocked{background:#f1f5f9;border-color:#cbd5e1;color:#64748b;opacity:0.75}
+.admin-slot.is-blocked{background:#f8fafc;border-color:#e2e8f0;color:#64748b}
+.metric-indicator.blocked-indicator{background:#475569}
+.slot-badge{font-size:0.65rem;padding:0.1rem 0.3rem;border-radius:3px;font-weight:600;margin-top:2px;display:inline-block;letter-spacing:0.02em}
+.badge-ev{background:#ecfdf5;color:#047857}
+.badge-accessible{background:#eff6ff;color:#1d4ed8}
+.badge-vip{background:#fefce8;color:#a16207}
+.brand,.header-actions{flex-shrink:0}
+.main-nav{min-width:0}
+@media(max-width:760px){.site-header .brand{flex:0 0 112px}.site-header .main-nav{flex:1;justify-content:center}.site-header .header-actions{flex:0 0 auto}}
+.facility-tools{display:flex;align-items:flex-end;gap:9px}
+.facility-create{position:relative}
+.facility-create summary{list-style:none;cursor:pointer;min-height:31px;font-size:8px;padding:0 10px}
+.facility-create summary::-webkit-details-marker{display:none}
+.facility-form{position:absolute;z-index:6;right:0;top:38px;width:260px;padding:15px;background:white;border:1px solid #dce4eb;border-radius:8px;box-shadow:0 12px 30px rgba(28,47,69,.15);display:flex;flex-direction:column;gap:9px}
+.facility-form .form-field{font-size:8px}
+.facility-form .form-field input{height:34px;font-size:9px}
+.facility-form .button{min-height:37px}
+@media(max-width:760px){.facility-tools{gap:6px}.facility-form{width:min(260px,calc(100vw - 60px))}}
+.parking-map-panel{margin:22px 0 26px;padding:19px;background:#fff;border:1px solid #e6ebf0;border-radius:12px;box-shadow:0 8px 24px rgba(28,47,69,.055)}
+.parking-map-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:13px}
+.parking-map-heading h3{margin:6px 0 3px;color:#233b56;font-size:18px;letter-spacing:-.025em}
+.parking-map-heading p{margin:0;color:#718096;font-size:11px}
+.parking-map-locate{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.parking-location-map{height:370px;overflow:hidden;border-radius:8px;background:#edf2f6;z-index:0}
+.parking-map-attribution{margin:7px 0 0;text-align:right;color:#8290a0;font-size:9px}
+.parking-map-attribution a{color:#546b84}
+.parking-map-icon-wrap{background:transparent;border:0}
+.parking-map-marker{display:flex;align-items:baseline;justify-content:center;gap:2px;min-width:76px;padding:7px 9px;background:#203b5b;border:2px solid #fff;border-radius:8px;color:white;box-shadow:0 3px 11px rgba(25,47,72,.28);font:700 12px/1 var(--font-sans);white-space:nowrap;transition:transform .15s,background .15s}
+.parking-map-marker small{font-size:9px;font-weight:500;opacity:.8}
+.parking-map-icon-wrap:hover .parking-map-marker{transform:translateY(-2px);background:#315b82}
+.parking-map-popup{min-width:180px;padding:2px}
+.parking-map-popup strong{display:block;color:#203b5b;font-size:13px}
+.parking-map-popup p{margin:5px 0;color:#68798c;font-size:11px;line-height:1.45}
+.parking-map-popup .parking-map-popup-spaces{color:#315b82;font-weight:600}
+.parking-map-popup button{margin-top:5px;padding:7px 10px;border:0;border-radius:5px;background:#203b5b;color:#fff;font-size:11px;font-weight:600;cursor:pointer}
+.parking-map-message{padding:24px;color:#617286;font-size:13px}
+.parking-card{scroll-margin-top:20px;transition:box-shadow .2s}
+.parking-card-highlight{box-shadow:0 0 0 3px rgba(49,91,130,.28),0 12px 28px rgba(28,47,69,.13)}
+@media(max-width:760px){.parking-map-panel{padding:13px;margin:17px 0 21px}.parking-map-heading{align-items:flex-start}.parking-map-heading h3{font-size:15px}.parking-map-heading p{max-width:230px;font-size:10px}.parking-map-locate{min-height:32px;padding:0 8px;font-size:9px}.parking-location-map{height:300px}}

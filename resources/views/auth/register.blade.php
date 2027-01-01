@@ -1,0 +1,7 @@
+@extends('layouts.app')
+
+@section('title', 'Create account')
+
+@section('content')
+<section class="auth-wrap"><div class="auth-card"><div class="auth-side"><div class="auth-side-mark">P</div><span class="eyebrow eyebrow-light">A BETTER WAY TO ARRIVE</span><h1>Make room<br>for more.</h1><p>One account keeps your vehicles, reservations and parking details close at hand.</p><div class="auth-side-note"><span class="live-pip"></span> Free account · No card required</div></div><div class="auth-form-panel"><div class="auth-heading"><span class="eyebrow">GET STARTED</span><h2>Create your account.</h2><p>A few details and you’re on your way.</p></div><form method="POST" action="{{ route('register.store') }}" class="form-stack">@csrf<label class="form-field">Full name<input type="text" name="name" value="{{ old('name') }}" autocomplete="name" required autofocus></label><label class="form-field">Email address<input type="email" name="email" value="{{ old('email') }}" autocomplete="email" required></label><label class="form-field">Password<input type="password" name="password" autocomplete="new-password" minlength="8" required><small>Use at least 8 characters.</small></label><label class="form-field">Confirm password<input type="password" name="password_confirmation" autocomplete="new-password" required></label><button class="button button-primary button-wide" type="submit">Create account <span>↗</span></button></form><p class="auth-switch">Already have an account? <a href="{{ route('login') }}">Log in</a></p></div></div></section>
+@endsection

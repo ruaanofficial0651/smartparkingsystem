@@ -1,0 +1,7 @@
+@extends('layouts.app')
+
+@section('title', 'Log in')
+
+@section('content')
+<section class="auth-wrap"><div class="auth-card"><div class="auth-side"><div class="auth-side-mark">P</div><span class="eyebrow eyebrow-light">WELCOME BACK</span><h1>Your next space<br>is waiting.</h1><p>Sign in to manage your vehicles, bookings and parking passes in one place.</p><div class="auth-side-note"><span class="live-pip"></span> Secure sign-in · SmartPark</div></div><div class="auth-form-panel"><div class="auth-heading"><span class="eyebrow">YOUR ACCOUNT</span><h2>Good to see you.</h2><p>Enter your details to continue.</p></div><form method="POST" action="{{ route('login.store') }}" class="form-stack">@csrf<label class="form-field">Email address<input type="email" name="email" value="{{ old('email') }}" autocomplete="email" required autofocus></label><label class="form-field">Password<input type="password" name="password" autocomplete="current-password" required></label><div style="display:flex; justify-content:space-between; align-items:center; margin-top:-4px;"><label class="check-field" style="margin:0;"><input type="checkbox" name="remember" value="1"> Keep me signed in</label><a href="{{ route('password.request') }}" style="font-size:0.85rem; color:#6b7280; text-decoration:none;">Forgot password?</a></div><button class="button button-primary button-wide" type="submit">Log in <span>↗</span></button></form><p class="auth-switch">New to SmartPark? <a href="{{ route('register') }}">Create an account</a></p></div></div></section>
+@endsection
